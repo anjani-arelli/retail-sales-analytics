@@ -12,6 +12,8 @@ years of orders for a fictional retailer, with realistic seasonality baked in.
 | `data/` | Python generator for the synthetic dataset (customers, products, stores, orders) |
 | `sql/01_schema.sql` | Star-schema DDL for SQL Server — 1 fact, 4 dimensions |
 | `sql/02_analysis_queries.sql` | The analysis layer: MoM/YoY growth, top products, store ranking, RFM segmentation, discount effectiveness |
+| `sql/03_rfm_segmentation.sql` | RFM scoring (1–5 per metric) and segment labels — Champions, Loyal, At risk, Lost |
+| `sql/04_cohort-retention.sql` | Monthly cohort retention: how many of each first-order month's customers come back, and when |
 | `powerbi/dax_measures.md` | Every DAX measure in the dashboard, with notes on why it's written that way |
 | `powerbi/model_notes.md` | Modeling decisions — grain, relationships, RLS approach, what I'd change at scale |
 
