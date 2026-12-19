@@ -15,6 +15,7 @@ years of orders for a fictional retailer, with realistic seasonality baked in.
 | `sql/03_rfm_segmentation.sql` | RFM scoring (1–5 per metric) and segment labels — Champions, Loyal, At risk, Lost |
 | `sql/04_cohort-retention.sql` | Monthly cohort retention: how many of each first-order month's customers come back, and when |
 | `sql/05_basket-analysis.sql` | Market-basket analysis: which products are bought together, with lift vs chance |
+| `sql/06_repeat-purchase-timing.sql` | Repeat-purchase timing: typical gaps between orders, by segment, and customers overdue against their own rhythm |
 | `powerbi/dax_measures.md` | Every DAX measure in the dashboard, with notes on why it's written that way |
 | `powerbi/model_notes.md` | Modeling decisions — grain, relationships, RLS approach, what I'd change at scale |
 
@@ -25,6 +26,7 @@ years of orders for a fictional retailer, with realistic seasonality baked in.
 - Do discounts move units, or just erode margin?
 - Which customer segments are worth protecting, and who's drifting away? (RFM)
 - How do stores compare once you rank them properly?
+- How long do customers usually wait between orders, and who is overdue against their own pattern?
 
 ## How to run it
 
